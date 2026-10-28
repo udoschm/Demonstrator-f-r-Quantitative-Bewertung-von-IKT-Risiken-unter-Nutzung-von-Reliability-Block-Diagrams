@@ -1,0 +1,11 @@
+services:
+  demonstrator:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - rbd-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  rbd-data:

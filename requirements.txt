@@ -1,0 +1,7 @@
+streamlit>=1.52
+pandas>=2.2
+reportlab>=4.2
+plotly>=6.0
+matplotlib>=3.8
+svglib>=1.5
+openpyxl>=3.1

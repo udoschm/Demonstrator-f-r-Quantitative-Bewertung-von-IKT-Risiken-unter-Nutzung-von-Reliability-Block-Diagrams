@@ -1,0 +1,17 @@
+.git
+.github
+.venv
+venv
+.rbd_data
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.zip
+.idea
+.vscode
+.DS_Store
+tests
+requirements-dev.txt
+pytest.ini
+README.md
