@@ -1,6 +1,6 @@
 FROM python:3.13-slim
 
-LABEL org.opencontainers.image.title="IKT-Risikobewertung mit Reliability Block Diagrams Demonstrator" \
+LABEL org.opencontainers.image.title="Demonstrator IKT-Risikobewertung mit Reliability Block Diagrams Demonstrator" \
       org.opencontainers.image.authors="Udo Schmidt" \
       org.opencontainers.image.description="Streamlit-Demonstrator zur IKT-Risikobewertung mit Reliability Block Diagrams"
 
